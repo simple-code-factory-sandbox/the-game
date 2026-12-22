@@ -1,0 +1,10 @@
+name: SP-5 Q7
+on:
+  pull_request:
+    branches:
+      - main
+jobs:
+  echo:
+    runs-on: ubuntu-24.04
+    steps:
+      - run: echo "SP-5 Q7"
